@@ -2,13 +2,13 @@
 
 A clean, minimal version of the modern About Me portfolio with just 3 essential files.
 
-## 📁 Files
+## Files
 
 - **`index.html`** - Complete HTML structure
 - **`styles.css`** - All CSS styles combined
 - **`script.js`** - All JavaScript functionality combined
 
-## ✨ Features
+## Features
 
 🎨 **Modern Design**
 - Glassmorphism effects with backdrop blur
@@ -27,13 +27,13 @@ A clean, minimal version of the modern About Me portfolio with just 3 essential 
 - Works perfectly on all screen sizes
 - Touch-friendly interface
 
-## 🚀 Quick Start
+## Quick Start
 
 1. **Download all 3 files** to the same folder
 2. **Open `index.html`** in your web browser
 3. **Customize the content** to make it yours!
 
-## 🎨 Customization
+## Customization
 
 ### Update Your Information
 Edit the HTML file and change:
@@ -61,26 +61,24 @@ Extend the JavaScript in `script.js` to add:
 - Custom functionality
 - Analytics tracking
 
-## 🌐 Browser Support
+## Browser Support
 
 ✅ Chrome 60+  
 ✅ Firefox 55+  
 ✅ Safari 12+  
 ✅ Edge 79+
 
-## 🎯 Performance
+## Performance
 
 - **Fast Loading**: No heavy frameworks or dependencies
 - **Optimized**: Efficient CSS animations using transforms
 - **Accessible**: Keyboard navigation and screen reader support
 - **SEO Ready**: Semantic HTML and meta tags included
 
-## 📝 License
+## License
 
 MIT License - Feel free to use, modify, and distribute!
 
 ---
-
-**Made with ❤️ in Seattle, WA**
 
 *Ready to deploy anywhere - just upload these 3 files!*
