@@ -7,6 +7,7 @@
     <a href="#quick-start">Quick Start</a> &middot;
     <a href="#license">License</a>
   </p>
+  <img src="docs/assets/hero.png" alt="About Me Portfolio screenshot" width="800" />
 </div>
 
 ## Files
