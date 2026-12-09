@@ -1,6 +1,12 @@
-# About Me Portfolio - Minimal Version
-
-A clean, minimal version of the modern About Me portfolio with just 3 essential files.
+<div align="center">
+  <h1>About Me Portfolio - Minimal Version</h1>
+  <p><strong>A clean, minimal version of the modern About Me portfolio with just 3 essential files.</strong></p>
+  <p>
+    <a href="#features">Features</a> &middot;
+    <a href="#quick-start">Quick Start</a> &middot;
+    <a href="#license">License</a>
+  </p>
+</div>
 
 ## Files
 
