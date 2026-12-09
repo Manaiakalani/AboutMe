@@ -1,4 +1,5 @@
 <div align="center">
+  <img src="docs/assets/logo.svg" alt="About Me Portfolio logo" width="96" />
   <h1>About Me Portfolio - Minimal Version</h1>
   <p><strong>A clean, minimal version of the modern About Me portfolio with just 3 essential files.</strong></p>
   <p>
