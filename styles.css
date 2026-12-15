@@ -629,7 +629,7 @@ body {
     transform: scale(1.1);
 }
 
-/* Inline brand icons (twitter, linkedin, github) sit inside the i tile */
+/* Inline icons (twitter, linkedin, github, email) sit inside the i tile */
 .social-card i.brand-icon svg {
     width: 24px;
     height: 24px;
