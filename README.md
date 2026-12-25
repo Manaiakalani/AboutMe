@@ -44,12 +44,14 @@
 ## Customization
 
 ### Update Your Information
-Edit the HTML file and change:
+The template ships with neutral placeholders (`Your Name`, `Your Role & Title`,
+`Your City, Country`, `@yourhandle`, `you@example.com`, and `https://example.com`
+in the meta tags). Edit `index.html` and replace:
 - Your name and title
-- Bio and description text  
+- Bio, description text, and stats
 - Social media links and handles
 - Quick links to your projects
-- Contact information
+- Contact information and canonical/Open Graph URLs
 
 ### Modify Colors & Styling
 Edit the CSS variables in `styles.css`:
